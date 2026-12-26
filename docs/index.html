@@ -1,1 +1,69 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>心动游乐场 · Heartcade</title><link rel="icon" href="icon.png"><style>body{margin:0;display:grid;place-items:center;min-height:100svh;background:#171229;color:white;font:16px/1.8 system-ui;text-align:center}a{color:#ff9ec4}img{width:110px}main{padding:24px}</style><main><img src="icon.png" alt=""><h1>心动游乐场</h1><p>一台电脑，两个人，12 款同屏游戏。</p><a href="https://github.com/XP-WW/heartcade-releases/releases">查看桌面版发布记录</a></main></html>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>心动游乐场 Heartcade · 12 款情侣同屏双人游戏</title>
+<meta name="description" content="和喜欢的人一起画画、猜词、写信、接星星。心动游乐场收录 12 款情侣同屏小游戏，支持 macOS、Windows 和 Linux，无需注册，离线可玩。">
+<link rel="canonical" href="https://heartcade.xpww.cn/">
+<meta property="og:title" content="心动游乐场 · Heartcade">
+<meta property="og:image" content="https://heartcade.xpww.cn/lobby.webp">
+<meta property="og:description" content="一台电脑，两个人，12 款同屏小游戏。">
+<meta name="theme-color" content="#100d23">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="hero.webp" as="image">
+<link rel="preload" href="pixel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script></head>
+<body>
+<header id="top"><nav class="wrap"><a href="#top" class="logo"><img width="45" height="45" src="icon.png" alt="">Heartcade</a>
+<div><a href="#games">游戏一览</a><a href="#download">下载安装</a><a href="#faq">常见问题</a></div>
+<a class="version" href="https://github.com/XP-WW/heartcade-releases/releases/latest">v1.0.0 <span>发布记录</span> <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></nav></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow"><svg viewBox="0 0 13 12" width="1em" height="1em" aria-hidden="true"><path fill="#d24283" d="M1 2h4v1h3V2h4v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4v-1H3V9H2V8H1V7H0V3h1z"/><path fill="#ff87b5" d="M1 1h4v1h1v1h1V2h1V1h4v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4V9H3V8H2V7H1V6H0V2h1z"/><path fill="#fff4fa" d="M2 2h2v1H3v1H2z"/></svg> PLAYER 1 <b>+</b> PLAYER 2</div>
+<h1>心动游乐场</h1>
+<p>一台电脑，两个人，12 款同屏小游戏。</p>
+<div class="actions"><a href="#download" class="primary"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载桌面版</a><button class="secondary random"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h.01m4 4h.01m4 4h.01"/></svg>随机挑一款</button></div>
+<small>macOS <b>·</b> Windows <b>·</b> Linux</small>
+</div></section>
+<section class="wrap" id="games"><div class="row"><h2>游戏一览<svg width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><path fill="#ffe188" d="M5 4h1v4h1v1h3v1H7v1H6v4H5v-4H4v-1H1V9h3V8h1z"/><path fill="#ffa8cb" d="M12 1h1v3h2v1h-2v3h-1V5h-2V4h2z"/></svg></h2>
+<div class="filters"><button aria-pressed="true">全部</button><button aria-pressed="false">默契考验</button><button aria-pressed="false">甜蜜互动</button><button aria-pressed="false">深度交流</button><button aria-pressed="false">双人挑战</button></div></div>
+<div class="grid">
+<button class="game" data-group="默契考验" data-rules="轮流看屏幕，在两个选项中悄悄选一个。一起揭晓答案，六轮后看看哪次选择最让你意外。" aria-haspopup="dialog"><img src="choices.webp" alt="" >
+<span class="line"><strong>默契二选一</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 分钟</small></span><span class="desc">同一道题，你们会选一样吗？</span></button>
+<button class="game" data-group="甜蜜互动" data-rules="每人三次机会，轮流抽一张真心话或大冒险。两个人都愿意再行动，随时可以换题或跳过。" aria-haspopup="dialog"><img src="dare.webp" alt="" >
+<span class="line"><strong>心动大冒险</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 分钟</small></span><span class="desc">真心话，还是来一次小挑战？</span></button>
+<button class="game" data-group="默契考验" data-rules="一人偷看题目，另一人暂时转身。藏好题目就开画，猜完一起看谜底。轮流画四轮，喜欢的画可以存到电脑上。" aria-haspopup="dialog"><img src="draw.webp" alt="" >
+<span class="line"><strong>你画我猜</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6 分钟</small></span><span class="desc">画得再抽象，也有人能懂。</span></button>
+<button class="game" data-group="双人挑战" data-rules="一人用 A 和 D，另一人用左右方向键，各自控制一只猫。接星星得一分，两人合接爱心得五分，试试在 45 秒内拿到 36 分。" aria-haspopup="dialog"><img src="stars.webp" alt="" >
+<span class="line"><strong>双人接星星</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 分钟</small></span><span class="desc">一起接住从天而降的星光。</span></button>
+<button class="game" data-group="深度交流" data-rules="在过去、此刻和未来里挑一个主题。一人说，另一人听，想听得更仔细就点「再聊一句」。四次分享，不用赶时间。" aria-haspopup="dialog"><img src="night.webp" alt="" loading="lazy">
+<span class="line"><strong>星夜心语</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 分钟</small></span><span class="desc">聊聊最近没来得及说的话。</span></button>
+<button class="game" data-group="甜蜜互动" data-rules="选好地点和空闲时间，轮流扭出三段约会安排。把喜欢的部分锁住，其余重新抽，最后把行程存成文本。" aria-haspopup="dialog"><img src="date.webp" alt="" loading="lazy">
+<span class="line"><strong>约会扭蛋机</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 分钟</small></span><span class="desc">抽出你们的下一次约会。</span></button>
+<button class="game" data-group="双人挑战" data-rules="每次翻开两张卡片，图案相同就得一分，还能再翻一次。没配对就换人，找齐八对后一起看成绩。" aria-haspopup="dialog"><img src="memory.webp" alt="" loading="lazy">
+<span class="line"><strong>记忆翻翻乐</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 分钟</small></span><span class="desc">翻翻看，谁先找到一对？</span></button>
+<button class="game" data-group="深度交流" data-rules="两个人轮流看屏幕，各写一封信。封好后再一起拆开，想珍藏就趁这一局还没结束，把两封信导出。" aria-haspopup="dialog"><img src="letters.webp" alt="" loading="lazy">
+<span class="line"><strong>时光邮局</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6 分钟</small></span><span class="desc">给坐在身旁的人写封信。</span></button>
+<button class="game" data-group="默契考验" data-rules="先让对方私下选出偏好，再由你来预测。猜中得一分，猜错就听听背后的故事。轮流当主角，一共六轮。" aria-haspopup="dialog"><img src="guess.webp" alt="" loading="lazy">
+<span class="line"><strong>谁更懂我</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 分钟</small></span><span class="desc">猜一个藏在日常里的小偏好。</span></button>
+<button class="game" data-group="甜蜜互动" data-rules="轮流掷骰，在停下来的格子里抽取小任务。遇到不想做的可以跳过，等两个人都到终点才算通关。" aria-haspopup="dialog"><img src="board.webp" alt="" loading="lazy">
+<span class="line"><strong>恋爱飞行棋</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 分钟</small></span><span class="desc">掷骰子，一起走到终点。</span></button>
+<button class="game" data-group="默契考验" data-rules="猜词的人背对屏幕，另一人用自己的话描述目标词，记得避开卡上的禁词。每人描述一分钟，猜不出可以跳过。" aria-haspopup="dialog"><img src="taboo.webp" alt="" loading="lazy">
+<span class="line"><strong>心灵传声筒</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 分钟</small></span><span class="desc">绕开禁词，说出彼此的暗号。</span></button>
+<button class="game" data-group="双人挑战" data-rules="一人守住 A 键，另一人守住 L 键。看到爱心亮起就抢按，也可以点各自的区域。抢跑会让对方得分。" aria-haspopup="dialog"><img src="reflex.webp" alt="" loading="lazy">
+<span class="line"><strong>心跳对决</strong><small><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 分钟</small></span><span class="desc">爱心亮起的瞬间，谁更快？</span></button>
+</div></section>
+<section id="download" class="wrap"><div class="scene"><h2>下载心动游乐场</h2><p>v1.0.0　·　无需注册，安装后可离线游玩</p></div>
+<div class="links"><a href="https://github.com/XP-WW/heartcade-releases/releases/download/v1.0.0/Heartcade-1.0.0-mac-arm64.zip"><strong>macOS</strong><span>Apple 芯片</span><small><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> 127 MB</small></a>
+<a href="https://github.com/XP-WW/heartcade-releases/releases/download/v1.0.0/Heartcade-1.0.0-mac-x64.zip"><strong>macOS</strong><span>Intel 芯片</span><small><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> 134 MB</small></a>
+<a href="https://github.com/XP-WW/heartcade-releases/releases/download/v1.0.0/Heartcade-1.0.0-win-x64.exe"><strong>Windows</strong><span>x64 · 安装程序</span><small><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> 132 MB</small></a>
+<a href="https://github.com/XP-WW/heartcade-releases/releases/download/v1.0.0/Heartcade-1.0.0-linux-x64.AppImage"><strong>Linux</strong><span>x64 · AppImage</span><small><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> 138 MB</small></a></div>
+<p class="note">Mac 需 macOS 13 或更高版本，应用使用临时签名，未经 Apple 公证。Windows 安装包未签名，系统可能提示风险。<a href="https://github.com/XP-WW/heartcade-releases/releases/tag/v1.0.0">查看 SHA-256 校验值 <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></p></section>
+<section id="faq" class="wrap"><h2>常见问题<svg width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><path fill="#ffe188" d="M5 4h1v4h1v1h3v1H7v1H6v4H5v-4H4v-1H1V9h3V8h1z"/><path fill="#ffa8cb" d="M12 1h1v3h2v1h-2v3h-1V5h-2V4h2z"/></svg></h2>
+<details><summary>怎么选择和安装对应版本？</summary><p>Mac 用户可以点苹果菜单中的「关于本机」，看到 Apple M 系列就选 Apple 芯片版，看到 Intel 就选 Intel 版。解压后将应用拖入「应用程序」。Windows x64 用户双击 .exe 安装。Linux x64 用户在文件属性中允许 AppImage 作为程序执行，再双击打开。</p></details><details><summary>能在两台电脑上联机吗？</summary><p>目前是两个人共用一台电脑的本地游戏。接星星可以同时操作键盘，写信和默契问答则需要轮流看屏幕。暂不支持远程联机或手机端。</p></details><details><summary>怎么开始第一局？</summary><p>打开游戏大厅，点右上角的两只猫就可以填写昵称和纪念日。点任意封面查看规则，或选「随机开玩」，再点「开始游玩」。</p><img loading="lazy" src="lobby.webp" alt="心动游乐场桌面版的游戏大厅"></details><details><summary>信件、画作和游玩记录会保存在哪里？</summary><p>档案、收藏、成就和游玩记录保存在本机。应用不会自动保存具体答案、信件、画作或约会计划。如果想留作纪念，请在本局结束前手动导出。</p></details>
+</section></main>
+<footer class="wrap"><span><svg viewBox="0 0 13 12" width="1em" height="1em" aria-hidden="true"><path fill="#d24283" d="M1 2h4v1h3V2h4v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4v-1H3V9H2V8H1V7H0V3h1z"/><path fill="#ff87b5" d="M1 1h4v1h1v1h1V2h1V1h4v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4V9H3V8H2V7H1V6H0V2h1z"/><path fill="#fff4fa" d="M2 2h2v1H3v1H2z"/></svg> Heartcade</span><a href="#top">回到顶部 ↑</a></footer>
+<dialog aria-labelledby="title"><img alt=""><button aria-label="关闭" id="close">×</button>
+<div><small></small><h2 id="title"></h2><p></p><div class="actions"><a class="primary" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载桌面版</a><button class="secondary random"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h.01m4 4h.01m4 4h.01"/></svg>换一款</button></div></div></dialog>
+</body></html>
